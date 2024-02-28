@@ -223,6 +223,125 @@
     "performancePoints": 3376,
     "isConnected": true,
     "backgroundColour": "ff010101"
+  },
+  "tourney": {
+    "manager": {
+      "ipcState": 1,
+      "bestOF": 1,
+      "teamName": {
+        "left": "",
+        "right": ""
+      },
+      "stars": {
+        "left": 0,
+        "right": 0
+      },
+      "bools": {
+        "scoreVisible": true,
+        "starsVisible": true
+      },
+      "chat": [],
+      "gameplay": {
+        "score": {
+          "left": 0,
+          "right": 0
+        }
+      }
+    },
+    "ipcClients": [
+      {
+        "team": "left",
+        "spectating": {
+          "name": "",
+          "country": "",
+          "userID": 0,
+          "accuracy": 0,
+          "rankedScore": 0,
+          "playCount": 0,
+          "globalRank": 0,
+          "totalPP": 0
+        },
+        "gameplay": {
+          "gameMode": 0,
+          "name": "",
+          "score": 0,
+          "accuracy": 0,
+          "combo": {
+            "current": 0,
+            "max": 0
+          },
+          "hp": {
+            "normal": 0,
+            "smooth": 0
+          },
+          "hits": {
+            "0": 0,
+            "50": 0,
+            "100": 0,
+            "300": 0,
+            "geki": 0,
+            "katu": 0,
+            "sliderBreaks": 0,
+            "grade": {
+              "current": "",
+              "maxThisPlay": ""
+            },
+            "unstableRate": 0,
+            "hitErrorArray": []
+          },
+          "mods": {
+            "num": 0,
+            "str": ""
+          }
+        }
+      },
+      {
+        "team": "right",
+        "spectating": {
+          "name": "",
+          "country": "",
+          "userID": 0,
+          "accuracy": 0,
+          "rankedScore": 0,
+          "playCount": 0,
+          "globalRank": 0,
+          "totalPP": 0
+        },
+        "gameplay": {
+          "gameMode": 0,
+          "name": "",
+          "score": 0,
+          "accuracy": 0,
+          "combo": {
+            "current": 0,
+            "max": 0
+          },
+          "hp": {
+            "normal": 0,
+            "smooth": 0
+          },
+          "hits": {
+            "0": 0,
+            "50": 0,
+            "100": 0,
+            "300": 0,
+            "geki": 0,
+            "katu": 0,
+            "sliderBreaks": 0,
+            "grade": {
+              "current": "",
+              "maxThisPlay": ""
+            },
+            "unstableRate": 0,
+            "hitErrorArray": []
+          },
+          "mods": {
+            "num": 0,
+            "str": ""
+          }
+        }
+      }
+    ]
   }
 }
 ```
