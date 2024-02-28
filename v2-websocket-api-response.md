@@ -238,6 +238,135 @@
     "collections": "F:\\Games\\osu!skins\\collection.db",
     "osudb": "F:\\Games\\osu!skins\\osu!.db",
     "scoresdb": "F:\\Games\\osu!skins\\scores.db"
+  },
+  "tourney": {
+    "scoreVisible": true,
+    "starsVisible": true,
+    "ipcState": 1,
+    "bestOF": 1,
+    "team": {
+      "left": "",
+      "right": ""
+    },
+    "points": {
+      "left": 0,
+      "right": 0
+    },
+    "chat": [],
+    "totalScore": {
+      "left": 0,
+      "right": 0
+    },
+    "clients": [
+      {
+        "team": "left",
+        "user": {
+          "id": 0,
+          "name": "",
+          "country": "",
+          "accuracy": 0,
+          "rankedScore": 0,
+          "playCount": 0,
+          "globalRank": 0,
+          "totalPP": 0
+        },
+        "play": {
+          "playerName": "",
+          "mode": {
+            "number": 0,
+            "name": "osu"
+          },
+          "score": 0,
+          "accuracy": 0,
+          "healthBar": {
+            "normal": 0,
+            "smooth": 0
+          },
+          "hits": {
+            "0": 0,
+            "50": 0,
+            "100": 0,
+            "300": 0,
+            "geki": 0,
+            "katu": 0,
+            "sliderBreaks": 0
+          },
+          "hitErrorArray": [],
+          "mods": {
+            "number": 0,
+            "name": ""
+          },
+          "combo": {
+            "current": 0,
+            "max": 0
+          },
+          "rank": {
+            "current": "",
+            "maxThisPlay": ""
+          },
+          "pp": {
+            "current": 0,
+            "fc": 0,
+            "maxAchievedThisPlay": 0
+          },
+          "unstableRate": 0
+        }
+      },
+      {
+        "team": "right",
+        "user": {
+          "id": 0,
+          "name": "",
+          "country": "",
+          "accuracy": 0,
+          "rankedScore": 0,
+          "playCount": 0,
+          "globalRank": 0,
+          "totalPP": 0
+        },
+        "play": {
+          "playerName": "",
+          "mode": {
+            "number": 0,
+            "name": "osu"
+          },
+          "score": 0,
+          "accuracy": 0,
+          "healthBar": {
+            "normal": 0,
+            "smooth": 0
+          },
+          "hits": {
+            "0": 0,
+            "50": 0,
+            "100": 0,
+            "300": 0,
+            "geki": 0,
+            "katu": 0,
+            "sliderBreaks": 0
+          },
+          "hitErrorArray": [],
+          "mods": {
+            "number": 0,
+            "name": ""
+          },
+          "combo": {
+            "current": 0,
+            "max": 0
+          },
+          "rank": {
+            "current": "",
+            "maxThisPlay": ""
+          },
+          "pp": {
+            "current": 0,
+            "fc": 0,
+            "maxAchievedThisPlay": 0
+          },
+          "unstableRate": 0
+        }
+      }
+    ]
   }
 }
 ```
