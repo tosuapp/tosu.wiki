@@ -1,4 +1,5 @@
 ```json
+
 {
   "state": 5,
   "session": {
@@ -6,15 +7,109 @@
     "playCount": 0
   },
   "settings": {
-    "leaderboardVisible": false,
     "interfaceVisible": true,
-    "replayUIVisible": false,
-    "chatVisible": 0,
-    "beatmapHasLeaderboard": false,
-    "bassDensity": 0,
+    "replayUIVisible": true,
+    "chatVisibilityStatus": {
+      "number": 0,
+      "name": "Hidden"
+    },
+    "leaderboard": {
+      "visible": false,
+      "type": {
+        "number": 1,
+        "name": "Global"
+      }
+    },
+    "progressBarType": 1,
+    "bassDensity": 3.3499999999999996,
+    "resolution": {
+      "fullscreen": false,
+      "width": 1920,
+      "height": 1080,
+      "widthFullscreen": 2560,
+      "heightFullscreen": 1440
+    },
+    "client": {
+      "updateAvailable": false,
+      "branch": 1,
+      "version": "b20240123"
+    },
+    "scoreMeter": {
+      "type": {
+        "number": 2,
+        "name": "Error"
+      },
+      "size": 1
+    },
+    "cursor": {
+      "useSkinCursor": true,
+      "autoSize": true,
+      "size": 1
+    },
+    "mouse": {
+      "rawInput": true,
+      "disableButtons": false,
+      "disableWheel": true,
+      "sensitivity": 1
+    },
+    "mania": {
+      "speedBPMScale": true,
+      "usePerBeatmapSpeedScale": true
+    },
+    "sort": {
+      "number": 0,
+      "name": "Artist"
+    },
+    "group": {
+      "number": 12,
+      "name": "Show_All"
+    },
+    "skin": {
+      "useDefaultSkinInEditor": false,
+      "ignoreBeatmapSkins": true,
+      "tintSliderBall": true,
+      "useTaikoSkin": true,
+      "name": "‹ₛ¥ᵥ› Lighis' ✦ The Sun, The Moon, The Star ✦"
+    },
     "mode": {
       "number": 0,
-      "name": "osu"
+      "name": "Osu"
+    },
+    "audio": {
+      "ignoreBeatmapSounds": true,
+      "useSkinSamples": true,
+      "volume": {
+        "master": 5,
+        "music": 85,
+        "effect": 100
+      },
+      "offset": {
+        "universal": 0
+      }
+    },
+    "background": {
+      "dim": 88,
+      "video": false,
+      "storyboard": false
+    },
+    "keybinds": {
+      "osu": {
+        "k1": "O",
+        "k2": "P",
+        "smokeKey": "S"
+      },
+      "fruits": {
+        "k1": "Left",
+        "k2": "Right",
+        "Dash": "LeftShift"
+      },
+      "taiko": {
+        "innerLeft": "X",
+        "innerRight": "C",
+        "outerLeft": "Z",
+        "outerRight": "V"
+      },
+      "quickRetry": "L"
     }
   },
   "profile": {
