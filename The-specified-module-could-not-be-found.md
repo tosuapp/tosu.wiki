@@ -1,3 +1,6 @@
+Run `tosu.exe` via cmd: [like this](https://github.com/KotRikD/tosu/wiki/Tosu-instantly-closes)
+
+
 ## If you encounter something like this
 
 <img src="https://github.com/KotRikD/tosu/assets/21735205/000368d2-cc98-4698-beb4-7825400a6f0b" width="900px" />
