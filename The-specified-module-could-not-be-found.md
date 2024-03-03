@@ -1,4 +1,4 @@
-Run `tosu.exe` via cmd: [like this](https://github.com/KotRikD/tosu/wiki/Tosu-instantly-closes)
+## Run `tosu.exe` via cmd: [like this](https://github.com/KotRikD/tosu/wiki/How-to-know-what-issue-you-have)
 
 
 ## If you encounter something like this
