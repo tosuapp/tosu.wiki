@@ -1,9 +1,11 @@
 ```json
-
 {
-  "state": 5,
+  "state": {
+    "number": 0,
+    "name": "Menu"
+  },
   "session": {
-    "playTime": 0,
+    "playTime": 115487,
     "playCount": 0
   },
   "settings": {
@@ -20,8 +22,11 @@
         "name": "Global"
       }
     },
-    "progressBarType": 1,
-    "bassDensity": 3.3499999999999996,
+    "progressBar": {
+      "number": 1,
+      "name": "Pie"
+    },
+    "bassDensity": 0.5,
     "resolution": {
       "fullscreen": false,
       "width": 1920,
