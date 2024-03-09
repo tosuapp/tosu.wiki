@@ -5,7 +5,7 @@
     "name": "Menu"
   },
   "session": {
-    "playTime": 115487,
+    "playTime": 2786,
     "playCount": 0
   },
   "settings": {
@@ -29,15 +29,15 @@
     "bassDensity": 0.5,
     "resolution": {
       "fullscreen": false,
-      "width": 1920,
-      "height": 1080,
+      "width": 1600,
+      "height": 900,
       "widthFullscreen": 2560,
       "heightFullscreen": 1440
     },
     "client": {
       "updateAvailable": false,
-      "branch": 1,
-      "version": "b20240123"
+      "branch": 0,
+      "version": "b20240121cuttingedge"
     },
     "scoreMeter": {
       "type": {
@@ -62,8 +62,8 @@
       "usePerBeatmapSpeedScale": true
     },
     "sort": {
-      "number": 0,
-      "name": "Artist"
+      "number": 3,
+      "name": "Date"
     },
     "group": {
       "number": 12,
@@ -74,7 +74,7 @@
       "ignoreBeatmapSkins": true,
       "tintSliderBall": true,
       "useTaikoSkin": true,
-      "name": "‹ₛ¥ᵥ› Lighis' ✦ The Sun, The Moon, The Star ✦"
+      "name": "-         《CK》 WhiteCat 3.0 ~ red"
     },
     "mode": {
       "number": 0,
@@ -84,7 +84,7 @@
       "ignoreBeatmapSounds": true,
       "useSkinSamples": true,
       "volume": {
-        "master": 5,
+        "master": 0,
         "music": 85,
         "effect": 100
       },
@@ -120,95 +120,90 @@
   "profile": {
     "userStatus": {
       "number": 65793,
-      "name": "connected"
+      "name": "Connected"
     },
     "banchoStatus": {
       "number": 0,
-      "name": "idle"
+      "name": "Idle"
     },
-    "id": 0,
-    "name": "",
+    "id": 9893708,
+    "name": "cyperdark",
     "mode": {
-      "number": 83
-    },
-    "rankedScore": 251090797510787070,
-    "level": 1.723116614315288e-32,
-    "accuracy": 0,
-    "pp": 0,
-    "playCount": 0,
-    "globalRank": 83,
-    "countryCode": {
       "number": 0,
-      "name": ""
+      "name": "Osu"
     },
-    "backgroundColour": "a"
+    "rankedScore": 2035933824,
+    "level": 96.28121185302734,
+    "accuracy": 97.47,
+    "pp": 3382,
+    "playCount": 23902,
+    "globalRank": 185019,
+    "countryCode": {
+      "number": 185,
+      "name": "RU"
+    },
+    "backgroundColour": "ff010101"
   },
   "beatmap": {
     "time": {
-      "live": 223987,
-      "firstObject": 11136,
-      "lastObject": 278136,
-      "mp3Length": 281353
+      "live": 2197,
+      "firstObject": 0,
+      "lastObject": 0
     },
     "status": {
-      "number": 4,
-      "name": "loved"
+      "number": 0
     },
-    "checksum": "b0c5ed7cbd9adca86d0ca99529978dd9",
-    "id": 4136599,
-    "set": 1945217,
-    "artist": "Given",
-    "artistUnicode": "ギヴン",
-    "title": "Yoru ga Akeru",
-    "titleUnicode": "夜が明ける",
-    "mapper": "AirinCat",
-    "version": "Normal",
+    "checksum": "54309531bb7402174969a8d837aead31",
+    "id": 0,
+    "set": -1,
+    "artist": "nekodex",
+    "artistUnicode": "nekodex",
+    "title": "circles!",
+    "titleUnicode": "circles!",
+    "mapper": "peppy",
+    "version": "",
     "stats": {
       "stars": {
         "live": 0,
-        "aim": 1.25,
-        "speed": 1.22,
-        "flashlight": 0.9,
-        "sliderFactor": 0.99,
-        "total": 2.58
+        "total": 0
       },
-      "AR": {
-        "original": 6,
-        "converted": 6
+      "ar": {
+        "original": 5,
+        "converted": 0
       },
-      "CS": {
-        "original": 3.6,
-        "converted": 3.6
+      "cs": {
+        "original": 5,
+        "converted": 0
       },
-      "OD": {
-        "original": 4,
-        "converted": 4
+      "od": {
+        "original": 5,
+        "converted": 0
       },
-      "HP": {
-        "original": 3,
-        "converted": 3
+      "hp": {
+        "original": 5,
+        "converted": 0
       },
       "bpm": {
-        "common": 180,
-        "min": 180,
-        "max": 180
+        "common": 0,
+        "min": 0,
+        "max": 0
       },
       "objects": {
-        "circles": 331,
-        "sliders": 290,
-        "spinners": 1,
+        "circles": 0,
+        "sliders": 0,
+        "spinners": 0,
         "holds": 0,
-        "total": 622
+        "total": 0
       },
-      "maxCombo": 948
+      "maxCombo": 0
     }
   },
   "play": {
+    "playerName": "",
     "mode": {
       "number": 0,
-      "name": "osu"
+      "name": "Osu"
     },
-    "name": "",
     "score": 0,
     "accuracy": 0,
     "healthBar": {
@@ -247,59 +242,22 @@
   "leaderboard": [],
   "performance": {
     "accuracy": {
-      "95": 14.296866660530243,
-      "96": 15.435392925101054,
-      "97": 16.86070049517429,
-      "98": 18.808710223159224,
-      "99": 22.059311604299626,
-      "100": 26.680941020715284
+      "95": 0,
+      "96": 0,
+      "97": 0,
+      "98": 0,
+      "99": 0,
+      "100": 0
     },
     "graph": {
-      "series": [
-        {
-          "name": "aim",
-          "data": [
-            18.315760241753466,
-            33.648193300009886,
-            23.347013984359556
-          ]
-        },
-        {
-          "name": "aimNoSliders",
-          "data": [
-            11.591445535879425,
-            17.218242232935584,
-            33.06468096056595
-          ]
-        },
-        {
-          "name": "flashlight",
-          "data": [
-            0.02599849972174804,
-            0.03097126606519538,
-            0.09336465695446802
-          ]
-        },
-        {
-          "name": "speed",
-          "data": [
-            11.116760061927843,
-            17.739399894900693,
-            20.83118631448457
-          ]
-        }
-      ],
-      "xaxis": [
-        0,
-        400,
-        800
-      ]
+      "series": [],
+      "xaxis": []
     }
   },
   "resultsScreen": {
     "mode": {
       "number": 0,
-      "name": "osu"
+      "name": "Osu"
     },
     "score": 0,
     "name": "",
@@ -320,21 +278,21 @@
   },
   "folders": {
     "game": "F:\\Games\\osu!skins",
-    "skin": "[DT] amatsuka uto",
+    "skin": "-         《CK》 WhiteCat 3.0 ~ red",
     "songs": "F:\\Games\\osu!skins\\Songs",
-    "beatmap": "1945217 Given - Yoru ga Akeru"
+    "beatmap": ""
   },
   "files": {
-    "beatmap": "Given - Yoru ga Akeru (AirinCat) [Normal].osu",
-    "background": "CUTSADAS.jpg",
-    "audio": "audio.mp3"
+    "beatmap": "nekodex - circles! (peppy).osu",
+    "background": "",
+    "audio": "circles.ogg"
   },
   "directPath": {
-    "beatmapFile": "F:\\Games\\osu!skins\\Songs\\1945217 Given - Yoru ga Akeru\\Given - Yoru ga Akeru (AirinCat) [Normal].osu",
-    "beatmapBackground": "F:\\Games\\osu!skins\\Songs\\1945217 Given - Yoru ga Akeru\\CUTSADAS.jpg",
-    "beatmapAudio": "F:\\Games\\osu!skins\\Songs\\1945217 Given - Yoru ga Akeru\\audio.mp3",
-    "beatmapFolder": "F:\\Games\\osu!skins\\Songs\\1945217 Given - Yoru ga Akeru",
-    "skinFolder": "F:\\Games\\osu!skins\\Skins\\[DT] amatsuka uto",
+    "beatmapFile": "F:\\Games\\osu!skins\\Songs\\nekodex - circles! (peppy).osu",
+    "beatmapBackground": "F:\\Games\\osu!skins\\Songs",
+    "beatmapAudio": "F:\\Games\\osu!skins\\Songs\\circles.ogg",
+    "beatmapFolder": "F:\\Games\\osu!skins\\Songs",
+    "skinFolder": "F:\\Games\\osu!skins\\Skins\\-         《CK》 WhiteCat 3.0 ~ red",
     "collections": "F:\\Games\\osu!skins\\collection.db",
     "osudb": "F:\\Games\\osu!skins\\osu!.db",
     "scoresdb": "F:\\Games\\osu!skins\\scores.db"
