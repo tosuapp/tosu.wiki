@@ -288,14 +288,11 @@
     "audio": "circles.ogg"
   },
   "directPath": {
-    "beatmapFile": "F:\\Games\\osu!skins\\Songs\\nekodex - circles! (peppy).osu",
-    "beatmapBackground": "F:\\Games\\osu!skins\\Songs",
-    "beatmapAudio": "F:\\Games\\osu!skins\\Songs\\circles.ogg",
-    "beatmapFolder": "F:\\Games\\osu!skins\\Songs",
-    "skinFolder": "F:\\Games\\osu!skins\\Skins\\-         《CK》 WhiteCat 3.0 ~ red",
-    "collections": "F:\\Games\\osu!skins\\collection.db",
-    "osudb": "F:\\Games\\osu!skins\\osu!.db",
-    "scoresdb": "F:\\Games\\osu!skins\\scores.db"
+    "beatmapFile": "1359962 onoken feat Natsukawa Yoko - Sakimori Souka\\onoken feat. Natsukawa Yoko - Sakimori Souka (ThunderBird2678) [Hyper].osu",
+    "beatmapBackground": "1359962 onoken feat Natsukawa Yoko - Sakimori Souka\\snow.jpg",
+    "beatmapAudio": "1359962 onoken feat Natsukawa Yoko - Sakimori Souka\\audio.mp3",
+    "beatmapFolder": "1359962 onoken feat Natsukawa Yoko - Sakimori Souka",
+    "skinFolder": "theskin"
   },
   "tourney": {
     "scoreVisible": true,
