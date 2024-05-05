@@ -59,11 +59,15 @@ I hope thats all you need to setup it, if you have any questions feel free to as
 
 ![1714853982_Wk8286GH6L](https://github.com/KotRikD/tosu/assets/21735205/7f39df13-10ef-41d7-8dea-806452df10d1)
 
-3. Click this button to start creating/editing settings
+3. Enable DevMode:
+
+![1714927056_pLva1vpsfD](https://github.com/KotRikD/tosu/assets/21735205/8f9564aa-4fa1-4097-8bde-4dab474b73aa)
+
+4. Click this button to start creating/editing settings
 
 ![image](https://github.com/KotRikD/tosu/assets/21735205/a4a6fed5-76e7-4f46-be3a-0ca75f67625d)
 
-4. Here you can add variety off settings, and implement them in your pp counter
+5. Here you can add variety off settings, and implement them in your pp counter
    1. You should always specify uniqueID, you'll use it to get it inside pp counter
 
 ![1714854338_wdFrpKUOZP](https://github.com/KotRikD/tosu/assets/21735205/6ef6ad49-0c63-459c-8e75-355fa2991fd9)
