@@ -10,6 +10,9 @@
 3. Now we can import script and have autocomplete, add this line to your script file. Example: [link](https://github.com/cyperdark/osu-counters/blob/master/quickstart/index.js#L2)
 ```js
 import WebSocketManager from 'PATH_TO_DOWNLOADED_SCRIPT';
+
+// example
+import WebSocketManager from './js/socket.js';
 ```
 <br>
 
