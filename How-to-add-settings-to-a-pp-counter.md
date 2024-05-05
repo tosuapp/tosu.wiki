@@ -71,3 +71,5 @@ I hope thats all you need to setup it, if you have any questions feel free to as
    1. You should always specify uniqueID, you'll use it to get it inside pp counter
 
 ![1714854338_wdFrpKUOZP](https://github.com/KotRikD/tosu/assets/21735205/6ef6ad49-0c63-459c-8e75-355fa2991fd9)
+
+6. After you added options click "Update settings"
