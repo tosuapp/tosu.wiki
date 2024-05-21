@@ -260,6 +260,7 @@
       "name": "Osu"
     },
     "score": 0,
+    "accuracy": 0,
     "name": "",
     "hits": {
       "0": 0,
