@@ -202,6 +202,7 @@
     "300": 0,
     "name": "",
     "score": 0,
+    "accuracy": 0,
     "maxCombo": 0,
     "mods": {
       "num": 0,
