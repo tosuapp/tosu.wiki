@@ -255,13 +255,13 @@
     }
   },
   "resultsScreen": {
+    "playerName": "",
     "mode": {
       "number": 0,
       "name": "Osu"
     },
     "score": 0,
     "accuracy": 0,
-    "name": "",
     "hits": {
       "0": 0,
       "50": 0,
@@ -274,7 +274,12 @@
       "number": 0,
       "name": ""
     },
+    "rank": "X",
     "maxCombo": 0,
+    "pp": {
+      "current": 0,
+      "fc": 0,
+    },
     "createdAt": ""
   },
   "folders": {
