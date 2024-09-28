@@ -1,5 +1,9 @@
 Welcome to the tosu wiki!
 
+[settings API](#settings-api) &#8203; &#8203; [socket wrapper](#socket-wrapper) &#8203; &#8203; [api](#web-and-websocket-api) &#8203; &#8203; [files api](#files-api) &#8203; &#8203; [fixing issue](#fixing-issues)
+
+<br>
+
 # Features
 
 ## Settings API
