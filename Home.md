@@ -48,7 +48,7 @@ use this [script.js](https://raw.githubusercontent.com/cyperdark/osu-counters/ma
 
 <br>
 
-## files api
+## Files api
 
 * current skin - `/files/skin/{filename}`
 * all beatmaps - `/files/beatmap/{path}` (or `/Songs/{path}`)
