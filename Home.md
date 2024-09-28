@@ -2,14 +2,14 @@ Welcome to the tosu wiki!
 
 # Features
 
-## Files api
+## files api
 
 * current skin - `/files/skin/{filename}`
 * all beatmaps - `/files/beatmap/{path}` (or `/Songs/{path}`)
 
 <br>
 
-## API's
+## web/socket api
 
 * `/ws` - gosu compatible api
   * `/json` - for preview or [see example here](https://github.com/KotRikD/tosu/wiki/v1-websocket-api-response)
