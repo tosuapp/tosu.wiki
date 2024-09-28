@@ -2,14 +2,25 @@ Welcome to the tosu wiki!
 
 # Features
 
-## files api
+## Settings API
 
-* current skin - `/files/skin/{filename}`
-* all beatmaps - `/files/beatmap/{path}` (or `/Songs/{path}`)
+Since `tosu` version **2.6.0** we have brand new feature that allow to <ins>**_customize_**</ins> overlays using **`Settings Api`**. <br>
+Example: [KeyOverlay by cyperdark](https://x.com/cpol_owo/status/1788186987372953682)
+
+See A [small tutorial](https://github.com/KotRikD/tosu/wiki/How-to-add-settings-to-a-pp-counter) on how to add **`Settings Api`** to your overlay.
 
 <br>
 
-## web/socket api
+## Socket wrapper
+
+Thing to <ins>**_simplify_**</ins> interaction with websocket and settings api (with autocomplete)
+use this [script.js](https://raw.githubusercontent.com/cyperdark/osu-counters/master/quickstart/js/socket.js) in your pp counter
+
+> Example of usage [can be found here](https://github.com/cyperdark/osu-counters/blob/master/quickstart/index.js)
+
+<br>
+
+## Web and Websocket api
 
 * `/ws` - gosu compatible api
   * `/json` - for preview or [see example here](https://github.com/KotRikD/tosu/wiki/v1-websocket-api-response)
@@ -37,22 +48,13 @@ Welcome to the tosu wiki!
 
 <br>
 
-# Settings API
+## files api
 
-A small tutorial [link](https://github.com/KotRikD/tosu/wiki/How-to-add-settings-to-a-pp-counter)
-
-<br>
-<br>
-
-# Socket wrapper
-
-thing to simplify interaction with websocket and settings api (with autocomplition)
-use this [script.js](https://raw.githubusercontent.com/cyperdark/osu-counters/master/quickstart/js/socket.js) in your pp counter
-
-> Example of usage [can be found here](https://github.com/cyperdark/osu-counters/blob/master/quickstart/index.js)
+* current skin - `/files/skin/{filename}`
+* all beatmaps - `/files/beatmap/{path}` (or `/Songs/{path}`)
 
 <br>
-<br>
+
 
 # Fixing issues
 
@@ -60,14 +62,3 @@ How to see what issue you have (if tosu instantly closes): [read here](https://g
 
 1. [The specified module could not be found](https://github.com/KotRikD/tosu/wiki/The-specified-module-could-not-be-found)
 2. For others join [discord](https://discord.gg/WX7BTs8kwh) and read **#faq** channel, before asking for help
-
-<br>
-<br>
-
-# Examples of API's
-
-v1 (gosu) [example.json](https://github.com/KotRikD/tosu/wiki/v1-websocket-api-response)
-
-v2 [example.json](https://github.com/KotRikD/tosu/wiki/v2-websocket-api-response)
-
-v2 precise [example.json](https://github.com/KotRikD/tosu/wiki/v2-precise-websocket-api-response)
