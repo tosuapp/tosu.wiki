@@ -55,7 +55,7 @@ websocket.api_v2((data) => {
   {
     field: 'settings',
     keys: [
-      'replayUIVisible',
+      'progressBar',
       {
         field: 'leaderboard',
         keys: [
@@ -105,7 +105,7 @@ websocket.onopen = () => {
         {
             field: 'settings',
             keys: [
-                'replayUIVisible',
+                'progressBar',
                 {
                     field: 'leaderboard',
                     keys: [
