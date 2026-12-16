@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page was last edited more than a year ago (`Sep 28, 2024`) and may contain outdated information.
+
 Welcome to the tosu wiki!
 
 [settings API](#settings-api) &#8203; &#8203; [socket wrapper](#socket-wrapper) &#8203; &#8203; [api](#web-and-websocket-api) &#8203; &#8203; [files api](#files-api) &#8203; &#8203; [fixing issue](#fixing-issues) &#8203; &#8203; [ingame overlay](#in-game-overlay)
